@@ -35,7 +35,7 @@ if prompt := st.chat_input("메시지를 입력하세요..."):
 
     with st.chat_message("assistant"):
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.8-flash",
             contents=prompt
         )
         st.markdown(response.text)
